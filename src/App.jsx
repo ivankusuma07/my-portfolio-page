@@ -352,8 +352,8 @@ const projects = [
   },
   {
     title: 'Pokédex BFF',
-    desc: 'Pokédex of all 1,351 Pokémon served by a single Node.js server: an Express backend-for-frontend over PokéAPI plus a React 19 app with server-side rendering built on Vite alone (no Next.js). Includes search, detail pages, and a team builder; tests run fully offline with MSW.',
-    tech: ['React 19', 'Vite SSR', 'Express', 'TypeScript', 'TanStack Query'],
+    desc: 'Pokédex of all 1,351 Pokémon from one Node.js server: an Express backend-for-frontend over PokéAPI with TTL/LRU caching, request de-duplication, and on-the-fly WebP artwork via sharp, plus a React 19 app server-rendered with Vite alone (no Next.js). Detail pages show stats, evolution chains, type matchups, and moves; search and a 6-member team builder run client-side.',
+    tech: ['React 19', 'Vite SSR', 'Express', 'TypeScript', 'TanStack Query', 'GSAP'],
     images: ['/images/32_pokedex_react_bff.jpg'],
     links: {
       live: 'https://pokedex-react-vite-bff.vercel.app/',
