@@ -185,6 +185,16 @@ const projects = [
     category: 'Web',
   },
   {
+    title: 'Pokédex BFF',
+    desc: 'Pokédex of all 1,351 Pokémon served by a single Node.js server: an Express backend-for-frontend over PokéAPI plus a React 19 app with server-side rendering built on Vite alone (no Next.js). Includes search, detail pages, and a team builder; tests run fully offline with MSW.',
+    tech: ['React 19', 'Vite SSR', 'Express', 'TypeScript', 'TanStack Query'],
+    images: ['/images/32_pokedex_react_bff.jpg'],
+    links: {
+      live: 'https://pokedex-react-vite-bff.vercel.app/',
+    },
+    category: 'Web',
+  },
+  {
     title: 'ViewTLab',
     desc: 'Dental clinic and lab management platform. Real-time WebSocket chat, 3D patient scan viewer, Google Calendar-style reservations, RBAC, activity logging, and aligner ordering.',
     tech: ['Nuxt 3', 'Tailwind', 'TypeScript', 'WebSocket'],
