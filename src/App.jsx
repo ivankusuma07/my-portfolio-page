@@ -104,16 +104,6 @@ const experiences = [
 
 const projects = [
   {
-    title: 'Pokédex BFF',
-    desc: 'Pokédex of all 1,351 Pokémon served by a single Node.js server: an Express backend-for-frontend over PokéAPI plus a React 19 app with server-side rendering built on Vite alone (no Next.js). Includes search, detail pages, and a team builder; tests run fully offline with MSW.',
-    tech: ['React 19', 'Vite SSR', 'Express', 'TypeScript', 'TanStack Query'],
-    images: ['/images/32_pokedex_react_bff.jpg'],
-    links: {
-      live: 'https://pokedex-react-vite-bff.vercel.app/',
-    },
-    category: 'Web',
-  },
-  {
     title: 'My Nitro',
     desc: 'Self-service nitrogen filling desktop app on mini PC. Select vehicle type, choose service, set pressure target, pay via digital wallet — machine fills tires automatically.',
     tech: ['Electron.js', 'Nuxt.js'],
@@ -359,6 +349,16 @@ const projects = [
       live: 'https://feeflow.claims/',
     },
     category: 'Web3',
+  },
+  {
+    title: 'Pokédex BFF',
+    desc: 'Pokédex of all 1,351 Pokémon served by a single Node.js server: an Express backend-for-frontend over PokéAPI plus a React 19 app with server-side rendering built on Vite alone (no Next.js). Includes search, detail pages, and a team builder; tests run fully offline with MSW.',
+    tech: ['React 19', 'Vite SSR', 'Express', 'TypeScript', 'TanStack Query'],
+    images: ['/images/32_pokedex_react_bff.jpg'],
+    links: {
+      live: 'https://pokedex-react-vite-bff.vercel.app/',
+    },
+    category: 'Web',
   },
 ]
 
