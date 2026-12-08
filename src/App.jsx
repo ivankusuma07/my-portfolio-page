@@ -306,7 +306,47 @@ const projects = [
     tech: ['Next.js', 'React', 'ERC-404', 'Uniswap v4'],
     images: ['/images/27_arrowsmith.png'],
     links: {
-      live: 'https://arrowsmith-sigma.vercel.app/',
+      live: 'https://www.arrow-smith.tech/',
+    },
+    category: 'Web3',
+  },
+  {
+    title: 'Lockkeeper',
+    desc: 'Uniswap v4 hook that routes swaps into Pons bonding curves on Robinhood Chain, so any wallet or aggregator can trade launchpad tokens before they graduate.',
+    tech: ['Uniswap v4', 'Robinhood Chain'],
+    images: ['/images/28_lockkeeper.jpg'],
+    links: {
+      live: 'https://www.uselockkeeper.site/',
+    },
+    category: 'Web3',
+  },
+  {
+    title: 'ZeroK',
+    desc: 'Memecoin launchpad for LayerZero\'s Zero chain. One-transaction fixed-supply launches with no owner, mint, or tax; a bonding curve that "boils over" into its own DEX with burned liquidity, 50% creator fee share, anti-sniper fee, and Heat Points for early buyers.',
+    tech: ['Bonding Curve', 'DEX', 'LayerZero'],
+    images: ['/images/29_zerok.jpg'],
+    links: {
+      live: 'https://www.zerokpad.tech/',
+    },
+    category: 'Web3',
+  },
+  {
+    title: 'Vellum',
+    desc: 'Self-custodial app that buys tokenized stocks on Robinhood Chain into a fresh ERC-4337 smart account per lot, derived from a single wallet signature. Tracks cost basis, per-lot P&L, and notes in an encrypted in-browser vault.',
+    tech: ['Next.js 16', 'ERC-4337', 'ZeroDev', 'Uniswap v3'],
+    images: ['/images/30_vellum.jpg'],
+    links: {
+      live: 'https://vellum-lots.vercel.app/',
+    },
+    category: 'Web3',
+  },
+  {
+    title: 'FeeFlow',
+    desc: 'Sends the creator fees of a Pons v2 token on Robinhood Chain to any X account. The account owner logs in with X and claims the fees, needing a wallet only at the moment of claiming.',
+    tech: ['X OAuth', 'Robinhood Chain'],
+    images: ['/images/31_feeflow.jpg'],
+    links: {
+      live: 'https://feeflow.claims/',
     },
     category: 'Web3',
   },
